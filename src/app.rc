@@ -1,0 +1,25 @@
+1 ICON "app.ico"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "Saturn 48 calculator"
+   VALUE "ProductName", "Saturn 48"
+   VALUE "FileVersion", "1.0"
+   VALUE "ProductVersion", "1.0"
+   VALUE "LegalCopyright", "GNU GPL v2 or later. CPU core from x48 and x48ng."
+   VALUE "OriginalFilename", "Saturn48.exe"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

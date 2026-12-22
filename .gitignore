@@ -1,0 +1,12 @@
+# HP firmware is copyright HP: never commit it
+*.rom
+*.ROM
+gxrom*
+rom.48g*
+*.sav
+
+# build output
+*.exe
+*.pdb
+functions
+.DS_Store
